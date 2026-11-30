@@ -1,0 +1,43 @@
+{
+  "dataset": "DeepCrack",
+  "purpose": "framework smoke test only; not the published benchmark split",
+  "counts": {
+    "train": 2,
+    "val": 1,
+    "test": 1
+  },
+  "samples": [
+    {
+      "phase": "test",
+      "image": "test_img/111212-1.jpg",
+      "mask": "test_lab/111212-1.png",
+      "source_phase": "test",
+      "group": "111212",
+      "sha256": "6d16c1218575e6573ebabf952f5aadd09c39c008e467767e3ff0c3547351069c"
+    },
+    {
+      "phase": "val",
+      "image": "val_img/11111.jpg",
+      "mask": "val_lab/11111.png",
+      "source_phase": "train",
+      "group": "11111",
+      "sha256": "ae57ecf44ee75dedb8a2897dd975cade168bec7515dbf4c4bdcca9f52214c587"
+    },
+    {
+      "phase": "train",
+      "image": "train_img/11112.jpg",
+      "mask": "train_lab/11112.png",
+      "source_phase": "train",
+      "group": "11112",
+      "sha256": "44e62c6410a898b496e245ac28f3f1604c31acb04cad4e5b0551738f40a78313"
+    },
+    {
+      "phase": "train",
+      "image": "train_img/11113.jpg",
+      "mask": "train_lab/11113.png",
+      "source_phase": "train",
+      "group": "11113",
+      "sha256": "ab5a25f596a665aac2c36cf8174172dbd8dc8287cf01e638a514c640500beb37"
+    }
+  ]
+}

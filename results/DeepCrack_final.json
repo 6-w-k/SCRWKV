@@ -1,0 +1,25 @@
+{
+  "implementation": "query_dynamic_exact_v1_exp_decay",
+  "best_epoch": 26,
+  "validation": {
+    "precision": 0.8281320122898471,
+    "recall": 0.857662553573743,
+    "F1": 0.8426386355004358,
+    "crack_IoU": 0.7280687444277937,
+    "mIoU_micro": 0.8595176103434153,
+    "mIoU_image_mean": 0.8282165458342303,
+    "images": 62,
+    "threshold": 0.5
+  },
+  "test": {
+    "precision": 0.8993900524365203,
+    "recall": 0.7722642520555322,
+    "F1": 0.8309933271306662,
+    "crack_IoU": 0.7108542204391256,
+    "mIoU_micro": 0.8483942345586597,
+    "mIoU_image_mean": 0.8464093058632449,
+    "images": 237,
+    "threshold": 0.5
+  },
+  "total_seconds": 23300.600284363143
+}

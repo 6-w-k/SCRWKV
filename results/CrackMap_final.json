@@ -1,0 +1,26 @@
+{
+  "implementation": "query_dynamic_exact_v1_exp_decay",
+  "dataset": "CrackMap",
+  "best_epoch": 5,
+  "validation": {
+    "precision": 0.6951612412996565,
+    "recall": 0.8080659977388355,
+    "F1": 0.7473735805898211,
+    "crack_IoU": 0.5966452319772523,
+    "mIoU_micro": 0.7881976815531754,
+    "mIoU_image_mean": 0.7968269979352018,
+    "images": 18,
+    "threshold": 0.5
+  },
+  "test": {
+    "precision": 0.7400991230147355,
+    "recall": 0.7637334842366095,
+    "F1": 0.7517305838096263,
+    "crack_IoU": 0.6022182183264992,
+    "mIoU_micro": 0.7881507892463782,
+    "mIoU_image_mean": 0.7909488317725113,
+    "images": 18,
+    "threshold": 0.5
+  },
+  "total_seconds": 5513.955573124811
+}

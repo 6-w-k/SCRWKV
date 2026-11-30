@@ -1,0 +1,26 @@
+{
+  "implementation": "query_dynamic_exact_v1_exp_decay",
+  "dataset": "TUT",
+  "best_epoch": 19,
+  "validation": {
+    "precision": 0.776781985100418,
+    "recall": 0.795893593692894,
+    "F1": 0.7862216644984515,
+    "crack_IoU": 0.6477473204970122,
+    "mIoU_micro": 0.8173507816337796,
+    "mIoU_image_mean": 0.8158230038694633,
+    "images": 139,
+    "threshold": 0.5
+  },
+  "test": {
+    "precision": 0.8305799567519128,
+    "recall": 0.8483648257269555,
+    "F1": 0.8393781947036814,
+    "crack_IoU": 0.7232142209230504,
+    "mIoU_micro": 0.8571185327942618,
+    "mIoU_image_mean": 0.8472430494278015,
+    "images": 282,
+    "threshold": 0.5
+  },
+  "total_seconds": 64289.68400917016
+}

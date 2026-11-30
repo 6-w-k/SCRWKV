@@ -1,0 +1,43 @@
+{
+  "dataset": "TUT",
+  "purpose": "framework smoke test only; not the published benchmark split",
+  "counts": {
+    "train": 2,
+    "val": 1,
+    "test": 1
+  },
+  "samples": [
+    {
+      "phase": "test",
+      "image": "test_img/alternator_SYrKLoR.jpg",
+      "mask": "test_lab/alternator_SYrKLoR.png",
+      "source_phase": "test",
+      "group": "alternator_SYrKLoR",
+      "sha256": "0c604eff91fc6cb35dc3bcc5701b86731eb4f5a3bc4ccb6a544bf2bb21936b7c"
+    },
+    {
+      "phase": "val",
+      "image": "val_img/alternator_ZvKLrWr.jpg",
+      "mask": "val_lab/alternator_ZvKLrWr.png",
+      "source_phase": "val",
+      "group": "alternator_ZvKLrWr",
+      "sha256": "6c6340bdfde21d5e273479a72f87026a8f8de497ea83074b5e36a62c6b0a7139"
+    },
+    {
+      "phase": "train",
+      "image": "train_img/alternator_AGahTEz.jpg",
+      "mask": "train_lab/alternator_AGahTEz.png",
+      "source_phase": "train",
+      "group": "alternator_AGahTEz",
+      "sha256": "bfb9d71d3f0151fa42ff00e5698c9dd861d52c53263b83fdf312d1a1ff5f9d0a"
+    },
+    {
+      "phase": "train",
+      "image": "train_img/alternator_fixIFSr.jpg",
+      "mask": "train_lab/alternator_fixIFSr.png",
+      "source_phase": "train",
+      "group": "alternator_fixIFSr",
+      "sha256": "378cf48739647702d139e57651710c1db83047b860b874ef1c67992be2860ed7"
+    }
+  ]
+}

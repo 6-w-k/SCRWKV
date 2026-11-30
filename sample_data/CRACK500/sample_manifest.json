@@ -1,0 +1,43 @@
+{
+  "dataset": "CRACK500",
+  "purpose": "framework smoke test only; not the published benchmark split",
+  "counts": {
+    "train": 2,
+    "val": 1,
+    "test": 1
+  },
+  "samples": [
+    {
+      "phase": "test",
+      "image": "test_img/20160222_080933_361_1.jpg",
+      "mask": "test_lab/20160222_080933_361_1.png",
+      "source_phase": "test",
+      "group": "20160222_080933_361",
+      "sha256": "28c52a1456d157ced88471ee8218605bbcd5a69d0589126d9a2302add19b1c43"
+    },
+    {
+      "phase": "val",
+      "image": "val_img/20160222_080850_1281_361.jpg",
+      "mask": "val_lab/20160222_080850_1281_361.png",
+      "source_phase": "val",
+      "group": "20160222_080850_1281",
+      "sha256": "60c26f5ce09f01efddfd4cda7a2b5b4e0aa0a5c816d8b34228042d0f0d8f9d0f"
+    },
+    {
+      "phase": "train",
+      "image": "train_img/20160222_081011_1281_721.jpg",
+      "mask": "train_lab/20160222_081011_1281_721.png",
+      "source_phase": "train",
+      "group": "20160222_081011_1281",
+      "sha256": "1049fda5b2c67b26dc26362e347edec3338d1f469b7668d3aac0a573a18bcc64"
+    },
+    {
+      "phase": "train",
+      "image": "train_img/20160222_081011_1921_721.jpg",
+      "mask": "train_lab/20160222_081011_1921_721.png",
+      "source_phase": "train",
+      "group": "20160222_081011_1921",
+      "sha256": "4652c14c132f42a64a971ddf517db33157cfb15dc98b3370a0a87be7fcb4a059"
+    }
+  ]
+}

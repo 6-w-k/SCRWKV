@@ -1,0 +1,43 @@
+{
+  "dataset": "CrackMap",
+  "purpose": "framework smoke test only; not the published benchmark split",
+  "counts": {
+    "train": 2,
+    "val": 1,
+    "test": 1
+  },
+  "samples": [
+    {
+      "phase": "test",
+      "image": "test_img/GOPR0190 (1).png",
+      "mask": "test_lab/GOPR0190 (1).png",
+      "source_phase": "test",
+      "group": "GOPR0190",
+      "sha256": "bb8d63e444133b3a16c7696763601c1526d9585a45087d416ef63c41f751d0a7"
+    },
+    {
+      "phase": "val",
+      "image": "val_img/GOPR0132 (1).png",
+      "mask": "val_lab/GOPR0132 (1).png",
+      "source_phase": "val",
+      "group": "GOPR0132",
+      "sha256": "d6d3f06f67f7bb069f6a6e67f746ca3bd3f55e3146fbec916e20885b12708053"
+    },
+    {
+      "phase": "train",
+      "image": "train_img/GOPR0104 (1).png",
+      "mask": "train_lab/GOPR0104 (1).png",
+      "source_phase": "train",
+      "group": "GOPR0104",
+      "sha256": "b61f16d1a55621bf5069abc5cbeb8158d3361a055b5882df0ed736ddac72920f"
+    },
+    {
+      "phase": "train",
+      "image": "train_img/GOPR0106 (1).png",
+      "mask": "train_lab/GOPR0106 (1).png",
+      "source_phase": "train",
+      "group": "GOPR0106",
+      "sha256": "657ff4e0eb39f7f4b64c2cb2d73c129efdc0d18f51c6656f51fbd5e66afafca6"
+    }
+  ]
+}
