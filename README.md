@@ -133,4 +133,3 @@ python train_presplit.py --dataset_path data/CRACK500 --epochs 50 --num_threads 
 - 完整训练数据、预训练权重及多种子重复未包含在此；少量样例只支撑实验框架。
 - [第三方来源与署名](THIRD_PARTY_NOTICES.md)、[上游README](docs/upstream_README.md)、[原论文](https://arxiv.org/abs/2605.14926)。
 
-仓库持续集成只检查语法、样例配对与命令帮助，不把没有GPU的CI说成完成CUDA训练验证。
